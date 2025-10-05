@@ -1,0 +1,8 @@
+/node_modules
+/.env
+/.env.local
+.DS_Store
+/.next
+deploy-yolo.pdf
+deploy-yolo.txt
+DEPLOYMENT.md
